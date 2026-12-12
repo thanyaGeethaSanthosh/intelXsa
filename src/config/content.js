@@ -17,7 +17,7 @@ const serviceItems = [
     slug:        'graphics',
     icon:        'LayoutDashboard',
     title:       'Desigo CC & Niagara Graphics',
-    shortDesc:   'High-quality, user-friendly graphics for Desigo CC and Niagara HVAC and plant systems.',
+    shortDesc:   'High-quality & user-friendly graphics for Desigo CC and Niagara.',
     description: 'High-quality, user-friendly graphics for Desigo CC and Niagara systems, covering HVAC and plant systems such as AHU, FCU, FAHU, VAV, chillers, and pumps. Designed with dynamic visuals, alarms, and smooth navigation for better control and monitoring.',
     heroImage:   '/images/ahu-graphics.png',
     page: {
@@ -80,7 +80,7 @@ const serviceItems = [
     slug:        'io-wiring',
     icon:        'FileText',
     title:       'Engineering Documentation Service',
-    shortDesc:   'Comprehensive I/O lists, wiring diagrams, point schedules, and control documentation.',
+    shortDesc:   'Prepare BMS submittal document with IO list, DDC wiring diagram, Riser diagram etc.',
     description: 'Comprehensive development of I/O lists, wiring diagrams, point schedules, and control documentation to ensure smooth project execution and system integration.',
     heroImage:   'https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=1600&q=80',
     page: {
@@ -108,7 +108,7 @@ const serviceItems = [
     slug:        'controller-selection',
     icon:        'Server',
     title:       'BMS Design Engineering & BOQ Development',
-    shortDesc:   'Controller selection, I/O planning, and detailed BOQ preparation for efficient system design.',
+    shortDesc:   'Detailed BOQ preparation for efficient system design.',
     description: 'From controller selection and I/O planning to detailed BOQ preparation, we deliver comprehensive engineering support to ensure efficient system design, accurate material estimation, and successful project execution.',
     heroImage:   'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1600&q=80',
     page: {
@@ -136,7 +136,7 @@ const serviceItems = [
     slug:        'documentation',
     icon:        'BookOpen',
     title:       'DQ / IQ / OQ Documentation',
-    shortDesc:   'DQ, IQ & OQ documents per GMP guidelines, floor layouts, and hands-on BMS training.',
+    shortDesc:   'BMS Design Engineering & Preparing DQ, IQ and OQ documents as per relevant guild lines.',
     description: 'Complete preparation of Design Qualification, Installation Qualification & Operational Qualification documents as per GMP guidelines with 21 CFR Part 11 consideration.',
     heroImage:   'https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1600&q=80',
     page: {
@@ -221,7 +221,7 @@ export const content = {
   serviceHighlights: {
     heading: 'We Provide Back-end Support For',
     description: 'When your team is focused on project execution and on-site activities, we take care of the backend engineering work and provide dedicated remote support. This helps streamline project workflows, reduce delays, and make better use of valuable project time.',
-    backgroundImage: '/images/backend-support.jpg',
+    backgroundImage: '/images/Support-01.jpg',
     items: serviceItems.map((s) => ({ icon: s.icon, title: s.title, description: s.shortDesc })),
   },
 
